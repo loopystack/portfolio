@@ -1,0 +1,543 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#050a14" />
+    <script>
+      (function () {
+        try {
+          var th = localStorage.getItem("portfolio-theme");
+          if (th === "light" || th === "dark") {
+            document.documentElement.setAttribute("data-theme", th);
+          } else if (
+            window.matchMedia("(prefers-color-scheme: light)").matches
+          ) {
+            document.documentElement.setAttribute("data-theme", "light");
+          } else {
+            document.documentElement.setAttribute("data-theme", "dark");
+          }
+          if (localStorage.getItem("portfolio-lang") === "es") {
+            document.documentElement.setAttribute("lang", "es");
+          }
+        } catch (e) {}
+      })();
+    </script>
+    <title>Daniel De Leon — Email Marketing &amp; Design Portfolio</title>
+    <meta
+      name="description"
+      content="Daniel De Leon: branded email campaigns, Mailchimp support, and Canva-style presentations—organized, on-brand, and built for engagement."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <div class="page-wrap">
+      <header class="site-header">
+        <div class="container nav-inner">
+          <a class="logo" href="index.html">Daniel De Leon</a>
+          <nav class="nav-primary" aria-label="Primary">
+            <ul class="nav-list">
+              <li>
+                <a href="index.html" data-i18n="nav_home" aria-current="page"
+                  >Home</a
+                >
+              </li>
+              <li>
+                <a href="portfolio.html" data-i18n="nav_portfolio">Portfolio</a>
+              </li>
+              <li>
+                <a href="services.html" data-i18n="nav_services">Services</a>
+              </li>
+              <li><a href="about.html" data-i18n="nav_about">About</a></li>
+              <li>
+                <a href="contact.html" data-i18n="nav_contact">Contact</a>
+              </li>
+              <li class="nav-cta">
+                <a
+                  class="btn btn--primary"
+                  href="contact.html"
+                  data-i18n="nav_cta"
+                  >Contact Me</a
+                >
+              </li>
+            </ul>
+          </nav>
+          <div class="site-controls" role="toolbar" aria-label="Display">
+            <label class="visually-hidden" for="lang-select" data-i18n="label_language"
+              >Language</label
+            >
+            <select id="lang-select" class="site-controls__select">
+              <option value="en">EN</option>
+              <option value="es">ES</option>
+            </select>
+            <button
+              type="button"
+              id="theme-toggle"
+              class="site-controls__theme"
+              aria-pressed="false"
+            >
+              <span class="site-controls__theme-sun" aria-hidden="true">☀</span>
+              <span class="site-controls__theme-moon" aria-hidden="true">☽</span>
+            </button>
+          </div>
+          <button
+            class="nav-toggle"
+            type="button"
+            aria-label="Open menu"
+            aria-expanded="false"
+          >
+            <span></span>
+          </button>
+        </div>
+      </header>
+
+      <main>
+        <section class="hero">
+          <div class="container hero__grid">
+            <div class="hero__content fade-in">
+              <p class="section-kicker" data-i18n="idx_kicker">
+                Daniel De Leon · Email &amp; branded content
+              </p>
+              <h1 data-i18n="idx_h1">Email Marketing &amp; Design Portfolio</h1>
+              <p class="hero__lead" data-i18n="idx_lead">
+                I create clean, branded email campaigns and Canva-style
+                presentations that improve clarity, engagement, and visual
+                consistency.
+              </p>
+              <p data-i18n="idx_body">
+                From Mailchimp setup and template formatting to presentation
+                design in Canva, I help teams keep messaging organized,
+                audience-ready, and aligned with brand standards—so every send
+                and every slide feels intentional.
+              </p>
+              <div class="btn-row">
+                <a
+                  class="btn btn--primary"
+                  href="portfolio.html"
+                  data-i18n="idx_view_portfolio"
+                  >View Portfolio</a
+                >
+                <a class="btn btn--ghost" href="contact.html" data-i18n="nav_cta"
+                  >Contact Me</a
+                >
+              </div>
+            </div>
+            <div class="hero__visual fade-in">
+              <div class="hero__mockup-frame">
+                <img
+                  src="assets/images/hero-email-preview.png"
+                  width="1200"
+                  height="750"
+                  loading="eager"
+                  alt="Branded email campaign preview: hero, body content, and primary button"
+                />
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="skills-strip" aria-label="Core skills">
+          <div class="container skills-strip__inner">
+            <span class="skill-pill">Mailchimp Campaigns</span>
+            <span class="skill-pill">Canva Presentations</span>
+            <span class="skill-pill">Email Layout Design</span>
+            <span class="skill-pill">Audience Segmentation</span>
+            <span class="skill-pill">Campaign Reporting</span>
+            <span class="skill-pill">Organized Workflow Support</span>
+          </div>
+        </section>
+
+        <section class="section" id="featured">
+          <div class="container">
+            <header class="section-header fade-in">
+              <p class="section-kicker" data-i18n="idx_featured_kicker">
+                Featured work
+              </p>
+              <h2 data-i18n="idx_featured_h2">Selected projects</h2>
+              <p data-i18n="idx_featured_intro">
+                A snapshot of campaign design, presentation work, and
+                structured marketing support—each focused on clarity and brand
+                alignment.
+              </p>
+            </header>
+            <div class="grid-3">
+              <article class="card fade-in">
+                <div class="card__image">
+                  <div class="portfolio-showcase-card__media">
+                    <img
+                      class="portfolio-showcase-card__img"
+                      src="assets/images/portfolio-01.png"
+                      width="1200"
+                      height="750"
+                      loading="lazy"
+                      alt="Product launch campaign preview"
+                    />
+                    <p class="portfolio-showcase-card__overlay" data-i18n="pf_overlay_1">
+                      Tampa Property Management
+                    </p>
+                  </div>
+                </div>
+                <div class="card__body">
+                  <span class="card__tag">Email campaign</span>
+                  <h3 class="card__title">Product launch series</h3>
+                  <p class="card__meta">
+                    Three-send sequence with aligned hero art, product story,
+                    and a single clear CTA per message.
+                  </p>
+                  <a
+                    class="btn btn--ghost"
+                    href="case-study.html#product-launch"
+                    >View Case Study</a
+                  >
+                </div>
+              </article>
+              <article class="card fade-in">
+                <div class="card__image">
+                  <div class="portfolio-showcase-card__media">
+                    <img
+                      class="portfolio-showcase-card__img"
+                      src="assets/images/portfolio-02.png"
+                      width="1200"
+                      height="750"
+                      loading="lazy"
+                      alt="Monthly newsletter layout preview"
+                    />
+                    <p class="portfolio-showcase-card__overlay" data-i18n="pf_overlay_2">
+                      City Arts Collective
+                    </p>
+                  </div>
+                </div>
+                <div class="card__body">
+                  <span class="card__tag">Newsletter design</span>
+                  <h3 class="card__title">Monthly newsletter design</h3>
+                  <p class="card__meta">
+                    Editorial digest layout with intro, features, and scannable
+                    modules—ready for recurring sends.
+                  </p>
+                  <a
+                    class="btn btn--ghost"
+                    href="case-study.html#newsletter"
+                    >View Case Study</a
+                  >
+                </div>
+              </article>
+              <article class="card fade-in">
+                <div class="card__image">
+                  <div class="portfolio-showcase-card__media">
+                    <img
+                      class="portfolio-showcase-card__img"
+                      src="assets/images/portfolio-03.png"
+                      width="1200"
+                      height="750"
+                      loading="lazy"
+                      alt="Healthcare email layout preview"
+                    />
+                    <p class="portfolio-showcase-card__overlay" data-i18n="pf_overlay_3">
+                      Lakeside Family Health
+                    </p>
+                  </div>
+                </div>
+                <div class="card__body">
+                  <span class="card__tag">Email campaign</span>
+                  <h3 class="card__title">Healthcare promotional email</h3>
+                  <p class="card__meta">
+                    Trust-forward layout with calm typography and clear next
+                    steps for sensitive-topic messaging.
+                  </p>
+                  <a
+                    class="btn btn--ghost"
+                    href="case-study.html#healthcare"
+                    >View Case Study</a
+                  >
+                </div>
+              </article>
+            </div>
+          </div>
+        </section>
+
+        <section
+          class="section section--tight"
+          style="background: var(--color-bg-elevated)"
+        >
+          <div class="container">
+            <header class="section-header fade-in">
+              <p class="section-kicker">Presentations</p>
+              <h2>Canva presentation showcase</h2>
+              <p>
+                Decks built for leadership reviews, partner updates, and brand
+                storytelling—with layouts that are easy to reuse and update.
+              </p>
+            </header>
+            <div
+              class="grid-2 fade-in"
+              style="align-items: start; gap: 2.5rem 3rem"
+            >
+              <div class="slide-grid" style="grid-column: span 1">
+                <div class="slide-thumb slide-thumb--img">
+                  <img
+                    src="assets/images/portfolio-04.png"
+                    width="1200"
+                    height="750"
+                    loading="lazy"
+                    alt="Slide: title and brand story"
+                  />
+                  <span class="slide-thumb__caption">Title · brand story</span>
+                </div>
+                <div class="slide-thumb slide-thumb--img">
+                  <img
+                    src="assets/images/portfolio-04.png"
+                    width="1200"
+                    height="750"
+                    loading="lazy"
+                    alt="Slide: audience and positioning"
+                  />
+                  <span class="slide-thumb__caption">Audience &amp; positioning</span>
+                </div>
+                <div class="slide-thumb slide-thumb--img">
+                  <img
+                    src="assets/images/portfolio-05.png"
+                    width="1200"
+                    height="750"
+                    loading="lazy"
+                    alt="Slide: visual system"
+                  />
+                  <span class="slide-thumb__caption">Visual system</span>
+                </div>
+                <div class="slide-thumb slide-thumb--img">
+                  <img
+                    src="assets/images/portfolio-06.png"
+                    width="1200"
+                    height="750"
+                    loading="lazy"
+                    alt="Slide: next steps"
+                  />
+                  <span class="slide-thumb__caption">Next steps</span>
+                </div>
+              </div>
+              <div class="presentation-copy">
+                <p>
+                  Each slide is structured for scanning: one primary idea, a
+                  supporting line, and room for imagery—so the narrative stays
+                  easy to follow in a live meeting or async review.
+                </p>
+                <ul>
+                  <li>
+                    <strong style="color: var(--color-text)"
+                      >Branding consistency</strong
+                    >
+                    — color, logo placement, and image treatment match brand
+                    guidelines.
+                  </li>
+                  <li>
+                    <strong style="color: var(--color-text)"
+                      >Typography hierarchy</strong
+                    >
+                    — clear headline, subhead, and body patterns across slides.
+                  </li>
+                  <li>
+                    <strong style="color: var(--color-text)"
+                      >Clean structure</strong
+                    >
+                    — section breaks, numbered flows, and predictable layouts.
+                  </li>
+                  <li>
+                    <strong style="color: var(--color-text)"
+                      >Visual storytelling</strong
+                    >
+                    — photography and icons support the message without noise.
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="section">
+          <div class="container">
+            <header class="section-header fade-in">
+              <p class="section-kicker">Email design</p>
+              <h2>Sample email formats</h2>
+              <p>
+                Representative layouts for common sends—each tuned for subject
+                line clarity, scannable body copy, and a focused call to action.
+              </p>
+            </header>
+            <div class="email-type-grid">
+              <div class="email-sample fade-in">
+                <div class="email-sample__mock email-sample__mock--img">
+                  <img
+                    src="assets/images/portfolio-02.png"
+                    width="1200"
+                    height="750"
+                    loading="lazy"
+                    alt="Digest email layout preview"
+                  />
+                </div>
+                <div class="email-sample__subject">
+                  Subject: This month’s picks + one fresh idea
+                </div>
+                <p class="email-sample__preview">
+                  Preview: A short note on what’s new, a curated highlight, and
+                  a single link worth clicking.
+                </p>
+                <span class="email-sample__cta">Read the latest →</span>
+              </div>
+              <div class="email-sample fade-in">
+                <div class="email-sample__mock email-sample__mock--img">
+                  <img
+                    src="assets/images/portfolio-01.png"
+                    width="1200"
+                    height="750"
+                    loading="lazy"
+                    alt="Promotional email with hero and primary CTA"
+                  />
+                </div>
+                <div class="email-sample__subject">
+                  Subject: Introducing the new line—early access inside
+                </div>
+                <p class="email-sample__preview">
+                  Preview: Hero imagery, three benefit bullets, and one primary
+                  CTA to the collection page.
+                </p>
+                <span class="email-sample__cta">Shop the collection →</span>
+              </div>
+              <div class="email-sample fade-in">
+                <div class="email-sample__mock email-sample__mock--img">
+                  <img
+                    src="assets/images/portfolio-03.png"
+                    width="1200"
+                    height="750"
+                    loading="lazy"
+                    alt="Welcome email layout preview"
+                  />
+                </div>
+                <div class="email-sample__subject">
+                  Subject: You’re in—here’s what to expect next
+                </div>
+                <p class="email-sample__preview">
+                  Preview: Warm welcome, three onboarding steps, and helpful
+                  links—no clutter above the fold.
+                </p>
+                <span class="email-sample__cta">Get started →</span>
+              </div>
+              <div class="email-sample fade-in">
+                <div class="email-sample__mock email-sample__mock--img">
+                  <img
+                    src="assets/images/portfolio-04.png"
+                    width="1200"
+                    height="750"
+                    loading="lazy"
+                    alt="Event invitation email layout preview"
+                  />
+                </div>
+                <div class="email-sample__subject">
+                  Subject: Save the date · members-only screening
+                </div>
+                <p class="email-sample__preview">
+                  Preview: Event details, date/time block, address, and a
+                  calendar-friendly CTA.
+                </p>
+                <span class="email-sample__cta">Reserve a seat →</span>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="section section--tight">
+          <div class="container">
+            <header class="section-header fade-in">
+              <p class="section-kicker">How I work</p>
+              <h2>Built for marketing teams</h2>
+              <p>
+                I’m happiest partnering with marketers and founders who care
+                about craft, clarity, and follow-through.
+              </p>
+            </header>
+            <div class="work-style fade-in">
+              <ul class="work-style__list">
+                <li>Organized and detail-oriented across assets and versions</li>
+                <li>Consistent with brand voice, layout, and visual standards</li>
+                <li>Clear communication on timelines, blockers, and handoffs</li>
+                <li>Reliable with deadlines and thoughtful about priorities</li>
+                <li>Focused on clean presentation—in email and in decks</li>
+              </ul>
+            </div>
+          </div>
+        </section>
+
+        <section class="section">
+          <div class="container fade-in">
+            <div class="cta-band">
+              <h2 data-i18n="idx_cta_h2">
+                Looking for support with email campaigns and branded content?
+              </h2>
+              <p data-i18n="idx_cta_p">
+                Share a bit about your audience and goals—I’ll follow up with
+                thoughtful questions and a clear path forward.
+              </p>
+              <a class="btn btn--primary" href="contact.html" data-i18n="idx_cta_btn"
+                >Get In Touch</a
+              >
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <footer class="site-footer">
+        <div class="container footer-grid">
+          <div class="footer-brand">
+            <a class="logo" href="index.html">Daniel De Leon</a>
+            <p
+              class="mt-0"
+              style="margin-top: 0.75rem"
+              data-i18n="footer_tagline"
+            >
+              Daniel De Leon — email marketing and presentation design support.
+              Organized, brand-conscious, and easy for teams to run with.
+            </p>
+          </div>
+          <div class="footer-links">
+            <h4 data-i18n="footer_quick">Quick links</h4>
+            <ul>
+              <li>
+                <a href="portfolio.html" data-i18n="nav_portfolio">Portfolio</a>
+              </li>
+              <li>
+                <a href="services.html" data-i18n="nav_services">Services</a>
+              </li>
+              <li><a href="about.html" data-i18n="nav_about">About</a></li>
+              <li>
+                <a href="contact.html" data-i18n="nav_contact">Contact</a>
+              </li>
+            </ul>
+          </div>
+          <div class="footer-contact">
+            <h4 data-i18n="footer_contact_h">Contact</h4>
+            <p>
+              <a href="mailto:danieldeleon9921@gmail.com">danieldeleon9921@gmail.com</a>
+            </p>
+            <p class="footer-linkedin">
+              <a
+                href="https://www.linkedin.com/in/daniel-de-leon-a08ab6399"
+                target="_blank"
+                rel="noopener noreferrer"
+                data-i18n="footer_linkedin"
+                >LinkedIn</a
+              >
+            </p>
+          </div>
+        </div>
+        <div class="container footer-bottom">
+          <p id="footer-copy"></p>
+        </div>
+      </footer>
+    </div>
+    <script src="js/script.js"></script>
+  </body>
+</html>

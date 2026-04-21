@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" width="1200" height="750" role="img" aria-label="Segment mapping spreadsheet style">
+  <rect width="1200" height="750" fill="#f1f5f9"/>
+  <text x="48" y="52" font-family="system-ui,sans-serif" font-size="20" font-weight="700" fill="#0f172a">Audience sheet (sample)</text>
+  <rect x="48" y="80" width="1104" height="620" rx="8" fill="#fff" stroke="#cbd5e1"/>
+  <rect x="48" y="80" width="1104" height="36" fill="#e2e8f0"/>
+  <text x="64" y="103" font-family="system-ui,sans-serif" font-size="11" font-weight="600" fill="#475569">Segment</text>
+  <text x="280" y="103" font-family="system-ui,sans-serif" font-size="11" font-weight="600" fill="#475569">Rule</text>
+  <text x="560" y="103" font-family="system-ui,sans-serif" font-size="11" font-weight="600" fill="#475569">Example use</text>
+  <rect x="48" y="116" width="1104" height="44" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="64" y="142" font-family="system-ui,sans-serif" font-size="12" fill="#334155">New subs</text>
+  <text x="280" y="142" font-family="system-ui,sans-serif" font-size="12" fill="#64748b">joined &lt; 30d</text>
+  <text x="560" y="142" font-family="system-ui,sans-serif" font-size="12" fill="#64748b">Welcome series</text>
+  <rect x="48" y="160" width="1104" height="44" fill="#fff" stroke="#e2e8f0"/>
+  <text x="64" y="186" font-family="system-ui,sans-serif" font-size="12" fill="#334155">Buyers</text>
+  <text x="280" y="186" font-family="system-ui,sans-serif" font-size="12" fill="#64748b">1+ order</text>
+  <text x="560" y="186" font-family="system-ui,sans-serif" font-size="12" fill="#64748b">Cross-sell</text>
+  <rect x="48" y="204" width="1104" height="44" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="64" y="230" font-family="system-ui,sans-serif" font-size="12" fill="#334155">Lapsed</text>
+  <text x="280" y="230" font-family="system-ui,sans-serif" font-size="12" fill="#64748b">no open 90d</text>
+  <text x="560" y="230" font-family="system-ui,sans-serif" font-size="12" fill="#64748b">Winback</text>
+  <text x="64" y="320" font-family="system-ui,sans-serif" font-size="12" fill="#64748b">Google Sheets + Mailchimp tags (illustrative)</text>
+</svg>

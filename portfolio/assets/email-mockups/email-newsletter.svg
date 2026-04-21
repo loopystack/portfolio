@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" width="1200" height="750" role="img" aria-label="Monthly newsletter digest layout mockup">
+  <rect width="1200" height="750" fill="#e8edf3"/>
+  <rect x="80" y="40" width="1040" height="670" rx="12" fill="#fff" stroke="#cbd5e1"/>
+  <rect x="80" y="40" width="1040" height="36" fill="#0f2744"/>
+  <text x="600" y="64" text-anchor="middle" font-family="system-ui,sans-serif" font-size="13" fill="#e2e8f0">Monthly digest · Editorial template</text>
+  <rect x="120" y="100" width="520" height="140" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="140" y="140" font-family="system-ui,sans-serif" font-size="20" font-weight="700" fill="#0f172a">This month</text>
+  <text x="140" y="170" font-family="system-ui,sans-serif" font-size="13" fill="#64748b">Intro · one idea · scannable lines</text>
+  <rect x="660" y="100" width="420" height="300" rx="8" fill="#e0f2fe"/>
+  <text x="680" y="140" font-family="system-ui,sans-serif" font-size="14" font-weight="600" fill="#0369a1">Featured</text>
+  <rect x="680" y="160" width="380" height="56" rx="4" fill="#fff" opacity="0.9"/>
+  <rect x="680" y="228" width="380" height="56" rx="4" fill="#fff" opacity="0.85"/>
+  <rect x="680" y="296" width="380" height="56" rx="4" fill="#fff" opacity="0.8"/>
+  <rect x="120" y="260" width="520" height="200" rx="8" fill="#fff" stroke="#e2e8f0"/>
+  <text x="140" y="295" font-family="system-ui,sans-serif" font-size="14" font-weight="600" fill="#0f172a">Dates &amp; listings</text>
+  <rect x="140" y="310" width="480" height="12" rx="2" fill="#cbd5e1"/>
+  <rect x="140" y="332" width="420" height="12" rx="2" fill="#e2e8f0"/>
+  <rect x="140" y="354" width="460" height="12" rx="2" fill="#e2e8f0"/>
+  <rect x="120" y="480" width="960" height="120" rx="8" fill="#f1f5f9"/>
+  <text x="140" y="520" font-family="system-ui,sans-serif" font-size="13" font-weight="600" fill="#334155">Community notes</text>
+  <text x="140" y="548" font-family="system-ui,sans-serif" font-size="12" fill="#64748b">Footer modules · social · forward link</text>
+</svg>

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 200" width="560" height="200" role="img" aria-label="Event invitation email preview">
+  <rect width="560" height="200" fill="#fff" stroke="#e2e8f0"/>
+  <rect x="0" y="0" width="560" height="24" fill="#f1f5f9"/>
+  <rect x="16" y="44" width="380" height="56" rx="6" fill="#eef2ef"/>
+  <rect x="410" y="44" width="134" height="56" rx="6" fill="#1a2f4a" opacity="0.35"/>
+  <rect x="16" y="118" width="280" height="8" rx="2" fill="#cbd5e1"/>
+  <rect x="16" y="136" width="240" height="8" rx="2" fill="#e2e8f0"/>
+  <rect x="16" y="162" width="120" height="24" rx="4" fill="#00a2ff"/>
+  <text x="76" y="178" text-anchor="middle" font-family="system-ui,sans-serif" font-size="10" font-weight="600" fill="#fff">RSVP</text>
+</svg>

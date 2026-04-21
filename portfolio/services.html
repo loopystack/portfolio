@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#050a14" />
+    <script>
+      (function () {
+        try {
+          var th = localStorage.getItem("portfolio-theme");
+          if (th === "light" || th === "dark") {
+            document.documentElement.setAttribute("data-theme", th);
+          } else if (
+            window.matchMedia("(prefers-color-scheme: light)").matches
+          ) {
+            document.documentElement.setAttribute("data-theme", "light");
+          } else {
+            document.documentElement.setAttribute("data-theme", "dark");
+          }
+          if (localStorage.getItem("portfolio-lang") === "es") {
+            document.documentElement.setAttribute("lang", "es");
+          }
+        } catch (e) {}
+      })();
+    </script>
+    <title>Services — Daniel De Leon</title>
+    <meta
+      name="description"
+      content="Mailchimp setup, email templates, newsletters, Canva decks, segmentation, reporting, and workflow coordination."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <div class="page-wrap">
+      <header class="site-header">
+        <div class="container nav-inner">
+          <a class="logo" href="index.html">Daniel De Leon</a>
+          <nav class="nav-primary" aria-label="Primary">
+            <ul class="nav-list">
+              <li>
+                <a href="index.html" data-i18n="nav_home">Home</a>
+              </li>
+              <li>
+                <a href="portfolio.html" data-i18n="nav_portfolio">Portfolio</a>
+              </li>
+              <li>
+                <a
+                  href="services.html"
+                  data-i18n="nav_services"
+                  aria-current="page"
+                  >Services</a
+                >
+              </li>
+              <li><a href="about.html" data-i18n="nav_about">About</a></li>
+              <li>
+                <a href="contact.html" data-i18n="nav_contact">Contact</a>
+              </li>
+              <li class="nav-cta">
+                <a
+                  class="btn btn--primary"
+                  href="contact.html"
+                  data-i18n="nav_cta"
+                  >Contact Me</a
+                >
+              </li>
+            </ul>
+          </nav>
+          <div class="site-controls" role="toolbar" aria-label="Display">
+            <label class="visually-hidden" for="lang-select" data-i18n="label_language"
+              >Language</label
+            >
+            <select id="lang-select" class="site-controls__select">
+              <option value="en">EN</option>
+              <option value="es">ES</option>
+            </select>
+            <button
+              type="button"
+              id="theme-toggle"
+              class="site-controls__theme"
+              aria-pressed="false"
+            >
+              <span class="site-controls__theme-sun" aria-hidden="true">☀</span>
+              <span class="site-controls__theme-moon" aria-hidden="true">☽</span>
+            </button>
+          </div>
+          <button
+            class="nav-toggle"
+            type="button"
+            aria-label="Open menu"
+            aria-expanded="false"
+          >
+            <span></span>
+          </button>
+        </div>
+      </header>
+
+      <main>
+        <section class="page-hero">
+          <div class="container fade-in">
+            <p class="section-kicker">Services</p>
+            <h1 data-i18n="page_services_h1">
+              Support that keeps campaigns and decks moving
+            </h1>
+            <p
+              style="max-width: 52ch; font-size: 1.05rem"
+              data-i18n="page_services_intro"
+            >
+              Practical deliverables for marketing teams—clear scope, tidy
+              handoffs, and visuals that feel on-brand from subject line to
+              final slide.
+            </p>
+          </div>
+        </section>
+
+        <section class="section section--tight">
+          <div class="container">
+            <div class="grid-3">
+              <article class="card service-card fade-in">
+                <div class="card__body">
+                  <span class="card__tag">Execution</span>
+                  <h3 class="card__title">Mailchimp campaign setup</h3>
+                  <p class="card__meta">
+                    Structured builds that make testing, scheduling, and reporting
+                    easier for the whole team.
+                  </p>
+                  <ul>
+                    <li>Campaign architecture and naming conventions</li>
+                    <li>List and audience checks before send</li>
+                    <li>Testing checklist (links, preview text, UTMs as needed)</li>
+                    <li>Scheduled send or staged rollout support</li>
+                  </ul>
+                </div>
+              </article>
+
+              <article class="card service-card fade-in">
+                <div class="card__body">
+                  <span class="card__tag">Design</span>
+                  <h3 class="card__title">Email template design</h3>
+                  <p class="card__meta">
+                    Layout systems that stay flexible for future sends while
+                    protecting brand consistency.
+                  </p>
+                  <ul>
+                    <li>Modular sections for hero, body, and footer content</li>
+                    <li>Mobile-friendly spacing and typography hierarchy</li>
+                    <li>Button styles and divider patterns aligned to brand</li>
+                    <li>Asset export notes for smooth implementation</li>
+                  </ul>
+                </div>
+              </article>
+
+              <article class="card service-card fade-in">
+                <div class="card__body">
+                  <span class="card__tag">Editorial</span>
+                  <h3 class="card__title">Newsletter formatting</h3>
+                  <p class="card__meta">
+                    Turn drafts into polished sends—scannable, consistent, and
+                    ready for stakeholders to approve.
+                  </p>
+                  <ul>
+                    <li>Copy formatting and section rhythm</li>
+                    <li>Image cropping and placement for readability</li>
+                    <li>Subject line and preview text options</li>
+                    <li>Final proof pass before scheduling</li>
+                  </ul>
+                </div>
+              </article>
+
+              <article class="card service-card fade-in">
+                <div class="card__body">
+                  <span class="card__tag">Presentations</span>
+                  <h3 class="card__title">Canva presentation design</h3>
+                  <p class="card__meta">
+                    Decks for internal updates, partner pitches, and brand
+                    storytelling—with layouts teammates can reuse.
+                  </p>
+                  <ul>
+                    <li>Master slide styles and grid structure</li>
+                    <li>Typography pairing and slide titles that scan well</li>
+                    <li>Photo treatment and icon consistency</li>
+                    <li>Export-ready files for sharing</li>
+                  </ul>
+                </div>
+              </article>
+
+              <article class="card service-card fade-in">
+                <div class="card__body">
+                  <span class="card__tag">Strategy support</span>
+                  <h3 class="card__title">Audience segmentation support</h3>
+                  <p class="card__meta">
+                    Helpful frameworks—not buzzwords—so messages reach the right
+                    people without fragmenting your list.
+                  </p>
+                  <ul>
+                    <li>Segment hypotheses tied to campaign goals</li>
+                    <li>Tag and group recommendations (tool-appropriate)</li>
+                    <li>Simple documentation for future campaigns</li>
+                    <li>Collaboration with stakeholders on priorities</li>
+                  </ul>
+                </div>
+              </article>
+
+              <article class="card service-card fade-in">
+                <div class="card__body">
+                  <span class="card__tag">Insights</span>
+                  <h3 class="card__title">Campaign reporting</h3>
+                  <p class="card__meta">
+                    Summaries stakeholders actually read—clear highlights,
+                    context, and next steps.
+                  </p>
+                  <ul>
+                    <li>Key metrics framed for your audience</li>
+                    <li>Qualitative observations (creative, timing, audience)</li>
+                    <li>Recommendations for the next send or test</li>
+                    <li>Optional one-page Canva layout for sharing</li>
+                  </ul>
+                </div>
+              </article>
+
+              <article
+                class="card service-card service-card--wide fade-in"
+              >
+                <div class="card__body">
+                  <span class="card__tag">Operations</span>
+                  <h3 class="card__title">Workflow coordination</h3>
+                  <p class="card__meta">
+                    Calm project rhythm across tools—so approvals, assets, and
+                    deadlines stay visible.
+                  </p>
+                  <ul>
+                    <li>
+                      Task setup in ClickUp (or your team’s tool) with clear
+                      owners
+                    </li>
+                    <li>
+                      Lightweight status updates that respect everyone’s time
+                    </li>
+                    <li>Asset collection checklist (copy, images, legal lines)</li>
+                    <li>
+                      Handoff package: links, exports, and notes for the next
+                      cycle
+                    </li>
+                  </ul>
+                </div>
+              </article>
+            </div>
+          </div>
+        </section>
+
+        <section class="section">
+          <div class="container fade-in">
+            <div class="cta-band">
+              <h2>Tell me what you’re launching—or what needs polish</h2>
+              <p>
+                Share your timeline and tools. I’ll respond with a clear sense of
+                fit and what a first engagement could look like.
+              </p>
+              <a class="btn btn--primary" href="contact.html">Start a conversation</a>
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <footer class="site-footer">
+        <div class="container footer-grid">
+          <div class="footer-brand">
+            <a class="logo" href="index.html">Daniel De Leon</a>
+            <p
+              class="mt-0"
+              style="margin-top: 0.75rem"
+              data-i18n="footer_tagline"
+            >
+              Daniel De Leon — email marketing and presentation design support.
+              Organized, brand-conscious, and easy for teams to run with.
+            </p>
+          </div>
+          <div class="footer-links">
+            <h4 data-i18n="footer_quick">Quick links</h4>
+            <ul>
+              <li>
+                <a href="portfolio.html" data-i18n="nav_portfolio">Portfolio</a>
+              </li>
+              <li>
+                <a href="services.html" data-i18n="nav_services">Services</a>
+              </li>
+              <li><a href="about.html" data-i18n="nav_about">About</a></li>
+              <li>
+                <a href="contact.html" data-i18n="nav_contact">Contact</a>
+              </li>
+            </ul>
+          </div>
+          <div class="footer-contact">
+            <h4 data-i18n="footer_contact_h">Contact</h4>
+            <p>
+              <a href="mailto:danieldeleon9921@gmail.com">danieldeleon9921@gmail.com</a>
+            </p>
+            <p class="footer-linkedin">
+              <a
+                href="https://www.linkedin.com/in/daniel-de-leon-a08ab6399"
+                target="_blank"
+                rel="noopener noreferrer"
+                data-i18n="footer_linkedin"
+                >LinkedIn</a
+              >
+            </p>
+          </div>
+        </div>
+        <div class="container footer-bottom">
+          <p id="footer-copy"></p>
+        </div>
+      </footer>
+    </div>
+    <script src="js/script.js"></script>
+  </body>
+</html>

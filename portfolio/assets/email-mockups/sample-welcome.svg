@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 200" width="560" height="200" role="img" aria-label="Welcome email preview">
+  <rect width="560" height="200" fill="#fff" stroke="#e2e8f0"/>
+  <rect x="0" y="0" width="560" height="24" fill="#f1f5f9"/>
+  <text x="280" y="90" text-anchor="middle" font-family="system-ui,sans-serif" font-size="36" fill="#00a2ff">*</text>
+  <rect x="120" y="110" width="320" height="10" rx="2" fill="#cbd5e1"/>
+  <rect x="160" y="130" width="240" height="10" rx="2" fill="#e2e8f0"/>
+  <rect x="200" y="155" width="160" height="26" rx="6" fill="#0f2744"/>
+  <text x="280" y="173" text-anchor="middle" font-family="system-ui,sans-serif" font-size="10" font-weight="600" fill="#fff">Get started</text>
+</svg>

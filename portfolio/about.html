@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#050a14" />
+    <script>
+      (function () {
+        try {
+          var th = localStorage.getItem("portfolio-theme");
+          if (th === "light" || th === "dark") {
+            document.documentElement.setAttribute("data-theme", th);
+          } else if (
+            window.matchMedia("(prefers-color-scheme: light)").matches
+          ) {
+            document.documentElement.setAttribute("data-theme", "light");
+          } else {
+            document.documentElement.setAttribute("data-theme", "dark");
+          }
+          if (localStorage.getItem("portfolio-lang") === "es") {
+            document.documentElement.setAttribute("lang", "es");
+          }
+        } catch (e) {}
+      })();
+    </script>
+    <title>About — Daniel De Leon</title>
+    <meta
+      name="description"
+      content="Professional background in email marketing support, Canva presentations, and organized campaign execution."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <div class="page-wrap">
+      <header class="site-header">
+        <div class="container nav-inner">
+          <a class="logo" href="index.html">Daniel De Leon</a>
+          <nav class="nav-primary" aria-label="Primary">
+            <ul class="nav-list">
+              <li>
+                <a href="index.html" data-i18n="nav_home">Home</a>
+              </li>
+              <li>
+                <a href="portfolio.html" data-i18n="nav_portfolio">Portfolio</a>
+              </li>
+              <li>
+                <a href="services.html" data-i18n="nav_services">Services</a>
+              </li>
+              <li>
+                <a
+                  href="about.html"
+                  data-i18n="nav_about"
+                  aria-current="page"
+                  >About</a
+                >
+              </li>
+              <li>
+                <a href="contact.html" data-i18n="nav_contact">Contact</a>
+              </li>
+              <li class="nav-cta">
+                <a
+                  class="btn btn--primary"
+                  href="contact.html"
+                  data-i18n="nav_cta"
+                  >Contact Me</a
+                >
+              </li>
+            </ul>
+          </nav>
+          <div class="site-controls" role="toolbar" aria-label="Display">
+            <label class="visually-hidden" for="lang-select" data-i18n="label_language"
+              >Language</label
+            >
+            <select id="lang-select" class="site-controls__select">
+              <option value="en">EN</option>
+              <option value="es">ES</option>
+            </select>
+            <button
+              type="button"
+              id="theme-toggle"
+              class="site-controls__theme"
+              aria-pressed="false"
+            >
+              <span class="site-controls__theme-sun" aria-hidden="true">☀</span>
+              <span class="site-controls__theme-moon" aria-hidden="true">☽</span>
+            </button>
+          </div>
+          <button
+            class="nav-toggle"
+            type="button"
+            aria-label="Open menu"
+            aria-expanded="false"
+          >
+            <span></span>
+          </button>
+        </div>
+      </header>
+
+      <main>
+        <section class="page-hero">
+          <div class="container fade-in">
+            <p class="section-kicker">About</p>
+            <h1 data-i18n="page_about_h1">
+              Marketing support rooted in clarity and craft
+            </h1>
+            <p
+              style="max-width: 52ch; font-size: 1.05rem"
+              data-i18n="page_about_intro"
+            >
+              I help teams communicate with confidence—through polished email
+              campaigns, structured presentations, and dependable coordination
+              behind the scenes.
+            </p>
+          </div>
+        </section>
+
+        <section class="section section--tight">
+          <div class="container">
+            <div class="grid-2 fade-in" style="align-items: start; gap: 3rem">
+              <div>
+                <h2 style="margin-bottom: 1rem">Professional introduction</h2>
+                <p>
+                  I’m Daniel De Leon, an email marketing and design specialist
+                  focused on execution that looks as good as it performs. My work
+                  spans Mailchimp campaign setup, branded email layouts, and
+                  Canva decks that leadership teams are proud to present.
+                </p>
+                <p>
+                  I’m comfortable translating goals into structured sends:
+                  segmentation considerations, thoughtful content hierarchy, and
+                  reporting that answers “what happened—and what should we try
+                  next?” without overwhelming stakeholders with jargon.
+                </p>
+              </div>
+              <div
+                class="card"
+                style="
+                  padding: 1.75rem;
+                  box-shadow: var(--shadow-soft);
+                  transform: none;
+                "
+              >
+                <h3 style="margin-bottom: 0.75rem">What I bring to a team</h3>
+                <p style="margin-bottom: 0">
+                  A calm, organized partner for launches, newsletters, and
+                  recurring programs—someone who notices the small details
+                  (links, alt text, spacing) because they’re part of the brand
+                  experience too.
+                </p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="section" style="background: var(--color-bg-elevated)">
+          <div class="container fade-in">
+            <header class="section-header">
+              <p class="section-kicker">Toolkit</p>
+              <h2>Tools I use every week</h2>
+              <p>
+                Comfortable across the platforms marketing teams rely on—so
+                handoffs stay smooth and files stay easy to find.
+              </p>
+            </header>
+            <div class="tools-grid" style="justify-content: center">
+              <span class="tool-badge">Mailchimp</span>
+              <span class="tool-badge">Canva</span>
+              <span class="tool-badge">Adobe Creative Cloud</span>
+              <span class="tool-badge">ClickUp</span>
+              <span class="tool-badge">Google Sheets</span>
+            </div>
+          </div>
+        </section>
+
+        <section class="section">
+          <div class="container fade-in">
+            <header class="section-header">
+              <p class="section-kicker">Work style</p>
+              <h2>How teammates describe working with me</h2>
+            </header>
+            <div class="trait-grid">
+              <div class="trait-card">
+                <strong>Organized</strong>
+                <span>Files, naming, and schedules you can trust.</span>
+              </div>
+              <div class="trait-card">
+                <strong>Responsive</strong>
+                <span>Quick on updates without sacrificing quality.</span>
+              </div>
+              <div class="trait-card">
+                <strong>Detail-focused</strong>
+                <span>Layouts, links, and proofing done with care.</span>
+              </div>
+              <div class="trait-card">
+                <strong>Creative</strong>
+                <span>Fresh visuals within real brand guardrails.</span>
+              </div>
+              <div class="trait-card">
+                <strong>Professional</strong>
+                <span>Clear writing and respectful collaboration.</span>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="section section--tight">
+          <div class="container fade-in">
+            <div class="cta-band">
+              <h2>Want to see how this shows up in projects?</h2>
+              <p>
+                Explore selected work, or reach out with a campaign or deck you
+                have in mind.
+              </p>
+              <div class="btn-row" style="justify-content: center; margin-top: 0">
+                <a class="btn btn--primary" href="portfolio.html"
+                  >View Portfolio</a
+                >
+                <a class="btn btn--ghost" href="contact.html">Contact</a>
+              </div>
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <footer class="site-footer">
+        <div class="container footer-grid">
+          <div class="footer-brand">
+            <a class="logo" href="index.html">Daniel De Leon</a>
+            <p
+              class="mt-0"
+              style="margin-top: 0.75rem"
+              data-i18n="footer_tagline"
+            >
+              Daniel De Leon — email marketing and presentation design support.
+              Organized, brand-conscious, and easy for teams to run with.
+            </p>
+          </div>
+          <div class="footer-links">
+            <h4 data-i18n="footer_quick">Quick links</h4>
+            <ul>
+              <li>
+                <a href="portfolio.html" data-i18n="nav_portfolio">Portfolio</a>
+              </li>
+              <li>
+                <a href="services.html" data-i18n="nav_services">Services</a>
+              </li>
+              <li><a href="about.html" data-i18n="nav_about">About</a></li>
+              <li>
+                <a href="contact.html" data-i18n="nav_contact">Contact</a>
+              </li>
+            </ul>
+          </div>
+          <div class="footer-contact">
+            <h4 data-i18n="footer_contact_h">Contact</h4>
+            <p>
+              <a href="mailto:danieldeleon9921@gmail.com">danieldeleon9921@gmail.com</a>
+            </p>
+            <p class="footer-linkedin">
+              <a
+                href="https://www.linkedin.com/in/daniel-de-leon-a08ab6399"
+                target="_blank"
+                rel="noopener noreferrer"
+                data-i18n="footer_linkedin"
+                >LinkedIn</a
+              >
+            </p>
+          </div>
+        </div>
+        <div class="container footer-bottom">
+          <p id="footer-copy"></p>
+        </div>
+      </footer>
+    </div>
+    <script src="js/script.js"></script>
+  </body>
+</html>

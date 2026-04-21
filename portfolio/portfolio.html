@@ -1,0 +1,415 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#050a14" />
+    <script>
+      (function () {
+        try {
+          var th = localStorage.getItem("portfolio-theme");
+          if (th === "light" || th === "dark") {
+            document.documentElement.setAttribute("data-theme", th);
+          } else if (
+            window.matchMedia("(prefers-color-scheme: light)").matches
+          ) {
+            document.documentElement.setAttribute("data-theme", "light");
+          } else {
+            document.documentElement.setAttribute("data-theme", "dark");
+          }
+          if (localStorage.getItem("portfolio-lang") === "es") {
+            document.documentElement.setAttribute("lang", "es");
+          }
+        } catch (e) {}
+      })();
+    </script>
+    <title>Portfolio — Daniel De Leon</title>
+    <meta
+      name="description"
+      content="Email campaigns, newsletters, Canva decks, segmentation plans, and reporting samples."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <div class="page-wrap">
+      <header class="site-header">
+        <div class="container nav-inner">
+          <a class="logo" href="index.html">Daniel De Leon</a>
+          <nav class="nav-primary" aria-label="Primary">
+            <ul class="nav-list">
+              <li>
+                <a href="index.html" data-i18n="nav_home">Home</a>
+              </li>
+              <li>
+                <a
+                  href="portfolio.html"
+                  data-i18n="nav_portfolio"
+                  aria-current="page"
+                  >Portfolio</a
+                >
+              </li>
+              <li>
+                <a href="services.html" data-i18n="nav_services">Services</a>
+              </li>
+              <li><a href="about.html" data-i18n="nav_about">About</a></li>
+              <li>
+                <a href="contact.html" data-i18n="nav_contact">Contact</a>
+              </li>
+              <li class="nav-cta">
+                <a
+                  class="btn btn--primary"
+                  href="contact.html"
+                  data-i18n="nav_cta"
+                  >Contact Me</a
+                >
+              </li>
+            </ul>
+          </nav>
+          <div class="site-controls" role="toolbar" aria-label="Display">
+            <label class="visually-hidden" for="lang-select" data-i18n="label_language"
+              >Language</label
+            >
+            <select id="lang-select" class="site-controls__select">
+              <option value="en">EN</option>
+              <option value="es">ES</option>
+            </select>
+            <button
+              type="button"
+              id="theme-toggle"
+              class="site-controls__theme"
+              aria-pressed="false"
+            >
+              <span class="site-controls__theme-sun" aria-hidden="true">☀</span>
+              <span class="site-controls__theme-moon" aria-hidden="true">☽</span>
+            </button>
+          </div>
+          <button
+            class="nav-toggle"
+            type="button"
+            aria-label="Open menu"
+            aria-expanded="false"
+          >
+            <span></span>
+          </button>
+        </div>
+      </header>
+
+      <main>
+        <section class="page-hero">
+          <div class="container fade-in">
+            <p class="section-kicker">Portfolio</p>
+            <h1 data-i18n="page_portfolio_h1">
+              Work samples across email and presentations
+            </h1>
+            <p
+              style="max-width: 52ch; font-size: 1.05rem"
+              data-i18n="page_portfolio_intro"
+            >
+              Six representative projects—each with a clear goal, thoughtful
+              layout, and practical deliverables for marketing stakeholders.
+            </p>
+          </div>
+        </section>
+
+        <section class="section section--tight section--portfolio-showcase">
+          <div class="container">
+            <div class="portfolio-filters fade-in" aria-hidden="true">
+              <span class="filter-pill">Email</span>
+              <span class="filter-pill">Newsletter</span>
+              <span class="filter-pill">Canva</span>
+              <span class="filter-pill">Strategy</span>
+              <span class="filter-pill">Reporting</span>
+              <span class="filter-pill">Brand</span>
+            </div>
+
+            <div class="grid-3 portfolio-showcase-grid">
+              <article class="portfolio-showcase-card fade-in">
+                <div class="portfolio-showcase-card__inner">
+                  <div class="portfolio-showcase-card__media">
+                    <img
+                      class="portfolio-showcase-card__img"
+                      src="assets/images/portfolio-01.png"
+                      width="1200"
+                      height="750"
+                      loading="lazy"
+                      alt="Multi-send Mailchimp launch: three stacked sends with hero and CTA"
+                    />
+                    <p class="portfolio-showcase-card__overlay" data-i18n="pf_overlay_1">
+                      Tampa Property Management
+                    </p>
+                  </div>
+                  <p class="portfolio-showcase-card__tag" data-i18n="pf_show_tag1">
+                    Email campaign
+                  </p>
+                  <h3 class="portfolio-showcase-card__title" data-i18n="pf_show_t1">
+                    Multi-send launch funnel — Mailchimp
+                  </h3>
+                  <p class="portfolio-showcase-card__desc" data-i18n="pf_show_d1">
+                    Three-part launch aligned to a landing page: teaser, reveal, and
+                    last-call—one CTA per message and matched preview text.
+                  </p>
+                  <p class="portfolio-showcase-card__tools">
+                    <span data-i18n="pf_label_tools">Tools:</span>
+                    <span data-i18n="pf_tool_1">Mailchimp, Canva, brand guidelines</span>
+                  </p>
+                  <a
+                    class="btn btn--ghost portfolio-showcase-card__btn"
+                    href="case-study.html#product-launch"
+                    data-i18n="pf_detail_btn"
+                    >View details</a
+                  >
+                </div>
+              </article>
+
+              <article class="portfolio-showcase-card fade-in">
+                <div class="portfolio-showcase-card__inner">
+                  <div class="portfolio-showcase-card__media">
+                    <img
+                      class="portfolio-showcase-card__img"
+                      src="assets/images/portfolio-02.png"
+                      width="1200"
+                      height="750"
+                      loading="lazy"
+                      alt="Monthly digest layout: cover story and dated events rail"
+                    />
+                    <p class="portfolio-showcase-card__overlay" data-i18n="pf_overlay_2">
+                      City Arts Collective
+                    </p>
+                  </div>
+                  <p class="portfolio-showcase-card__tag" data-i18n="pf_show_tag2">
+                    Newsletter design
+                  </p>
+                  <h3 class="portfolio-showcase-card__title" data-i18n="pf_show_t2">
+                    Monthly member digest — Mailchimp
+                  </h3>
+                  <p class="portfolio-showcase-card__desc" data-i18n="pf_show_d2">
+                    Editorial-style digest: hero story, three feature slots, and a
+                    dated events rail editors can refresh in under an hour.
+                  </p>
+                  <p class="portfolio-showcase-card__tools">
+                    <span data-i18n="pf_label_tools">Tools:</span>
+                    <span data-i18n="pf_tool_2">Mailchimp, Canva, Google Sheets</span>
+                  </p>
+                  <a
+                    class="btn btn--ghost portfolio-showcase-card__btn"
+                    href="case-study.html#newsletter"
+                    data-i18n="pf_detail_btn"
+                    >View details</a
+                  >
+                </div>
+              </article>
+
+              <article class="portfolio-showcase-card fade-in">
+                <div class="portfolio-showcase-card__inner">
+                  <div class="portfolio-showcase-card__media">
+                    <img
+                      class="portfolio-showcase-card__img"
+                      src="assets/images/portfolio-03.png"
+                      width="1200"
+                      height="750"
+                      loading="lazy"
+                      alt="Wellness email: booking CTA, two columns, disclaimer band"
+                    />
+                    <p class="portfolio-showcase-card__overlay" data-i18n="pf_overlay_3">
+                      Lakeside Family Health
+                    </p>
+                  </div>
+                  <p class="portfolio-showcase-card__tag" data-i18n="pf_show_tag3">
+                    Email campaign
+                  </p>
+                  <h3 class="portfolio-showcase-card__title" data-i18n="pf_show_t3">
+                    Wellness screening promo — Mailchimp
+                  </h3>
+                  <p class="portfolio-showcase-card__desc" data-i18n="pf_show_d3">
+                    Trust-first layout: plain-language benefits, booking module, and
+                    extra space around disclaimers for mobile readers.
+                  </p>
+                  <p class="portfolio-showcase-card__tools">
+                    <span data-i18n="pf_label_tools">Tools:</span>
+                    <span data-i18n="pf_tool_3">Mailchimp, Adobe Photoshop, Canva</span>
+                  </p>
+                  <a
+                    class="btn btn--ghost portfolio-showcase-card__btn"
+                    href="case-study.html#healthcare"
+                    data-i18n="pf_detail_btn"
+                    >View details</a
+                  >
+                </div>
+              </article>
+
+              <article class="portfolio-showcase-card fade-in">
+                <div class="portfolio-showcase-card__inner">
+                  <div class="portfolio-showcase-card__media">
+                    <img
+                      class="portfolio-showcase-card__img"
+                      src="assets/images/portfolio-04.png"
+                      width="1200"
+                      height="750"
+                      loading="lazy"
+                      alt="Canva sponsorship deck: tiers Silver Gold Premier"
+                    />
+                    <p class="portfolio-showcase-card__overlay" data-i18n="pf_overlay_4">
+                      Metro Film House
+                    </p>
+                  </div>
+                  <p class="portfolio-showcase-card__tag" data-i18n="pf_show_tag4">
+                    Canva presentation
+                  </p>
+                  <h3 class="portfolio-showcase-card__title" data-i18n="pf_show_t4">
+                    Partner sponsorship deck — Canva
+                  </h3>
+                  <p class="portfolio-showcase-card__desc" data-i18n="pf_show_d4">
+                    Story-first widescreen deck: audience proof, package tiers, and
+                    appendix detail—exported for live pitches and PDF follow-ups.
+                  </p>
+                  <p class="portfolio-showcase-card__tools">
+                    <span data-i18n="pf_label_tools">Tools:</span>
+                    <span data-i18n="pf_tool_4">Canva, brand kit, stock imagery</span>
+                  </p>
+                  <a
+                    class="btn btn--ghost portfolio-showcase-card__btn"
+                    href="case-study.html#cinema-deck"
+                    data-i18n="pf_detail_btn"
+                    >View details</a
+                  >
+                </div>
+              </article>
+
+              <article class="portfolio-showcase-card fade-in">
+                <div class="portfolio-showcase-card__inner">
+                  <div class="portfolio-showcase-card__media">
+                    <img
+                      class="portfolio-showcase-card__img"
+                      src="assets/images/portfolio-05.png"
+                      width="1200"
+                      height="750"
+                      loading="lazy"
+                      alt="Lifecycle map: New to VIP with tag chips"
+                    />
+                    <p class="portfolio-showcase-card__overlay" data-i18n="pf_overlay_5">
+                      Parker Street Commerce
+                    </p>
+                  </div>
+                  <p class="portfolio-showcase-card__tag" data-i18n="pf_show_tag5">
+                    Segmentation strategy
+                  </p>
+                  <h3 class="portfolio-showcase-card__title" data-i18n="pf_show_t5">
+                    Lifecycle &amp; tags model — Mailchimp
+                  </h3>
+                  <p class="portfolio-showcase-card__desc" data-i18n="pf_show_d5">
+                    Field + tag map for welcome, engaged, at-risk, and VIP—paired
+                    with a monthly hygiene checklist the admin can run in one pass.
+                  </p>
+                  <p class="portfolio-showcase-card__tools">
+                    <span data-i18n="pf_label_tools">Tools:</span>
+                    <span data-i18n="pf_tool_5">Mailchimp, Google Sheets, ClickUp</span>
+                  </p>
+                  <a
+                    class="btn btn--ghost portfolio-showcase-card__btn"
+                    href="case-study.html#segmentation"
+                    data-i18n="pf_detail_btn"
+                    >View details</a
+                  >
+                </div>
+              </article>
+
+              <article class="portfolio-showcase-card fade-in">
+                <div class="portfolio-showcase-card__inner">
+                  <div class="portfolio-showcase-card__media">
+                    <img
+                      class="portfolio-showcase-card__img"
+                      src="assets/images/portfolio-06.png"
+                      width="1200"
+                      height="750"
+                      loading="lazy"
+                      alt="Executive KPI report: open click unsub and bar trend"
+                    />
+                    <p class="portfolio-showcase-card__overlay" data-i18n="pf_overlay_6">
+                      Northwind Quarterly Review
+                    </p>
+                  </div>
+                  <p class="portfolio-showcase-card__tag" data-i18n="pf_show_tag6">
+                    Campaign report
+                  </p>
+                  <h3 class="portfolio-showcase-card__title" data-i18n="pf_show_t6">
+                    Executive KPI snapshot — Canva
+                  </h3>
+                  <p class="portfolio-showcase-card__desc" data-i18n="pf_show_d6">
+                    One-page recap: core metrics, trend strip, and three prioritized
+                    tests—written for stakeholders who want the “so what,” not raw CSVs.
+                  </p>
+                  <p class="portfolio-showcase-card__tools">
+                    <span data-i18n="pf_label_tools">Tools:</span>
+                    <span data-i18n="pf_tool_6">Mailchimp analytics, Canva, Sheets</span>
+                  </p>
+                  <a
+                    class="btn btn--ghost portfolio-showcase-card__btn"
+                    href="case-study.html#performance-report"
+                    data-i18n="pf_detail_btn"
+                    >View details</a
+                  >
+                </div>
+              </article>
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <footer class="site-footer">
+        <div class="container footer-grid">
+          <div class="footer-brand">
+            <a class="logo" href="index.html">Daniel De Leon</a>
+            <p
+              class="mt-0"
+              style="margin-top: 0.75rem"
+              data-i18n="footer_tagline"
+            >
+              Daniel De Leon — email marketing and presentation design support.
+              Organized, brand-conscious, and easy for teams to run with.
+            </p>
+          </div>
+          <div class="footer-links">
+            <h4 data-i18n="footer_quick">Quick links</h4>
+            <ul>
+              <li>
+                <a href="portfolio.html" data-i18n="nav_portfolio">Portfolio</a>
+              </li>
+              <li>
+                <a href="services.html" data-i18n="nav_services">Services</a>
+              </li>
+              <li><a href="about.html" data-i18n="nav_about">About</a></li>
+              <li>
+                <a href="contact.html" data-i18n="nav_contact">Contact</a>
+              </li>
+            </ul>
+          </div>
+          <div class="footer-contact">
+            <h4 data-i18n="footer_contact_h">Contact</h4>
+            <p>
+              <a href="mailto:danieldeleon9921@gmail.com">danieldeleon9921@gmail.com</a>
+            </p>
+            <p class="footer-linkedin">
+              <a
+                href="https://www.linkedin.com/in/daniel-de-leon-a08ab6399"
+                target="_blank"
+                rel="noopener noreferrer"
+                data-i18n="footer_linkedin"
+                >LinkedIn</a
+              >
+            </p>
+          </div>
+        </div>
+        <div class="container footer-bottom">
+          <p id="footer-copy"></p>
+        </div>
+      </footer>
+    </div>
+    <script src="js/script.js"></script>
+  </body>
+</html>

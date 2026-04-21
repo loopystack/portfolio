@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#050a14" />
+    <script>
+      (function () {
+        try {
+          var th = localStorage.getItem("portfolio-theme");
+          if (th === "light" || th === "dark") {
+            document.documentElement.setAttribute("data-theme", th);
+          } else if (
+            window.matchMedia("(prefers-color-scheme: light)").matches
+          ) {
+            document.documentElement.setAttribute("data-theme", "light");
+          } else {
+            document.documentElement.setAttribute("data-theme", "dark");
+          }
+          if (localStorage.getItem("portfolio-lang") === "es") {
+            document.documentElement.setAttribute("lang", "es");
+          }
+        } catch (e) {}
+      })();
+    </script>
+    <title>Contact — Daniel De Leon</title>
+    <meta
+      name="description"
+      content="Get in touch about email campaigns, Canva decks, and marketing support."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <div class="page-wrap">
+      <header class="site-header">
+        <div class="container nav-inner">
+          <a class="logo" href="index.html">Daniel De Leon</a>
+          <nav class="nav-primary" aria-label="Primary">
+            <ul class="nav-list">
+              <li>
+                <a href="index.html" data-i18n="nav_home">Home</a>
+              </li>
+              <li>
+                <a href="portfolio.html" data-i18n="nav_portfolio">Portfolio</a>
+              </li>
+              <li>
+                <a href="services.html" data-i18n="nav_services">Services</a>
+              </li>
+              <li><a href="about.html" data-i18n="nav_about">About</a></li>
+              <li>
+                <a
+                  href="contact.html"
+                  data-i18n="nav_contact"
+                  aria-current="page"
+                  >Contact</a
+                >
+              </li>
+              <li class="nav-cta">
+                <a
+                  class="btn btn--primary"
+                  href="contact.html"
+                  data-i18n="nav_cta"
+                  >Contact Me</a
+                >
+              </li>
+            </ul>
+          </nav>
+          <div class="site-controls" role="toolbar" aria-label="Display">
+            <label class="visually-hidden" for="lang-select" data-i18n="label_language"
+              >Language</label
+            >
+            <select id="lang-select" class="site-controls__select">
+              <option value="en">EN</option>
+              <option value="es">ES</option>
+            </select>
+            <button
+              type="button"
+              id="theme-toggle"
+              class="site-controls__theme"
+              aria-pressed="false"
+            >
+              <span class="site-controls__theme-sun" aria-hidden="true">☀</span>
+              <span class="site-controls__theme-moon" aria-hidden="true">☽</span>
+            </button>
+          </div>
+          <button
+            class="nav-toggle"
+            type="button"
+            aria-label="Open menu"
+            aria-expanded="false"
+          >
+            <span></span>
+          </button>
+        </div>
+      </header>
+
+      <main>
+        <section class="page-hero">
+          <div class="container fade-in">
+            <p class="section-kicker">Contact</p>
+            <h1 data-i18n="page_contact_h1">
+              Let’s talk about your next send or deck
+            </h1>
+            <p
+              style="max-width: 52ch; font-size: 1.05rem"
+              data-i18n="page_contact_intro"
+            >
+              Share a short note about your goals, timeline, and tools. I
+              typically reply within two business days.
+            </p>
+          </div>
+        </section>
+
+        <section class="section section--tight">
+          <div class="container contact-grid">
+            <div class="fade-in">
+              <h2 style="margin-bottom: 1rem" data-i18n="page_contact_email_h">
+                Direct email
+              </h2>
+              <p>
+                <span data-i18n="page_contact_email_p1"
+                  >Prefer email? Reach me at</span
+                >
+                <a href="mailto:danieldeleon9921@gmail.com"
+                  ><strong>danieldeleon9921@gmail.com</strong></a
+                >
+              </p>
+              <p>
+                <a
+                  href="https://www.linkedin.com/in/daniel-de-leon-a08ab6399"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  data-i18n="page_contact_linkedin"
+                  >Connect on LinkedIn</a
+                >
+              </p>
+              <p data-i18n="contact_extra">
+                If your note includes links to brand guidelines or example
+                campaigns, even better—I can respond with relevant questions
+                faster.
+              </p>
+            </div>
+            <div class="contact-card fade-in">
+              <h2
+                class="mt-0"
+                style="margin-bottom: 1rem; font-size: 1.35rem"
+                data-i18n="page_contact_form_h"
+              >
+                Send a message
+              </h2>
+              <p
+                class="form-message form-message--success"
+                id="form-success"
+                hidden
+              ></p>
+              <p
+                class="form-message form-message--error"
+                id="form-error"
+                hidden
+              ></p>
+              <form
+                id="contact-form"
+                data-contact-email="danieldeleon9921@gmail.com"
+                novalidate
+              >
+                <div class="form-group">
+                  <label for="name" data-i18n="form_name">Name</label>
+                  <input
+                    type="text"
+                    id="name"
+                    name="name"
+                    autocomplete="name"
+                    required
+                  />
+                </div>
+                <div class="form-group">
+                  <label for="email" data-i18n="form_email">Email</label>
+                  <input
+                    type="email"
+                    id="email"
+                    name="email"
+                    autocomplete="email"
+                    required
+                  />
+                </div>
+                <div class="form-group">
+                  <label for="subject" data-i18n="form_subject">Subject</label>
+                  <input type="text" id="subject" name="subject" required />
+                </div>
+                <div class="form-group">
+                  <label for="message" data-i18n="form_message">Message</label>
+                  <textarea id="message" name="message" required></textarea>
+                </div>
+                <button
+                  class="btn btn--primary"
+                  type="submit"
+                  data-i18n="form_submit"
+                >
+                  Send message
+                </button>
+              </form>
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <footer class="site-footer">
+        <div class="container footer-grid">
+          <div class="footer-brand">
+            <a class="logo" href="index.html">Daniel De Leon</a>
+            <p
+              class="mt-0"
+              style="margin-top: 0.75rem"
+              data-i18n="footer_tagline"
+            >
+              Daniel De Leon — email marketing and presentation design support.
+              Organized, brand-conscious, and easy for teams to run with.
+            </p>
+          </div>
+          <div class="footer-links">
+            <h4 data-i18n="footer_quick">Quick links</h4>
+            <ul>
+              <li>
+                <a href="portfolio.html" data-i18n="nav_portfolio">Portfolio</a>
+              </li>
+              <li>
+                <a href="services.html" data-i18n="nav_services">Services</a>
+              </li>
+              <li><a href="about.html" data-i18n="nav_about">About</a></li>
+              <li>
+                <a href="contact.html" data-i18n="nav_contact">Contact</a>
+              </li>
+            </ul>
+          </div>
+          <div class="footer-contact">
+            <h4 data-i18n="footer_contact_h">Contact</h4>
+            <p>
+              <a href="mailto:danieldeleon9921@gmail.com">danieldeleon9921@gmail.com</a>
+            </p>
+            <p class="footer-linkedin">
+              <a
+                href="https://www.linkedin.com/in/daniel-de-leon-a08ab6399"
+                target="_blank"
+                rel="noopener noreferrer"
+                data-i18n="footer_linkedin"
+                >LinkedIn</a
+              >
+            </p>
+          </div>
+        </div>
+        <div class="container footer-bottom">
+          <p id="footer-copy"></p>
+        </div>
+      </footer>
+    </div>
+    <script src="js/script.js"></script>
+  </body>
+</html>

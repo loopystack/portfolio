@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 250" width="400" height="250" role="img" aria-label="Slide: title and brand story">
+  <rect width="400" height="250" fill="#0f2744"/>
+  <rect x="24" y="20" width="352" height="4" fill="#fbbf24" opacity="0.85"/>
+  <text x="40" y="110" font-family="system-ui,sans-serif" font-size="22" font-weight="700" fill="#f8fafc">Brand story</text>
+  <text x="40" y="145" font-family="system-ui,sans-serif" font-size="12" fill="#94a3b8">Title slide · one primary idea</text>
+  <circle cx="320" cy="80" r="40" fill="#1e3a5f" opacity="0.6"/>
+</svg>

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 200" width="560" height="200" role="img" aria-label="Digest email preview">
+  <rect width="560" height="200" fill="#fff" stroke="#e2e8f0"/>
+  <rect x="0" y="0" width="560" height="24" fill="#f1f5f9"/>
+  <circle cx="14" cy="12" r="4" fill="#ef4444"/><circle cx="28" cy="12" r="4" fill="#f59e0b"/><circle cx="42" cy="12" r="4" fill="#22c55e"/>
+  <rect x="16" y="40" width="200" height="14" rx="2" fill="#cbd5e1"/>
+  <rect x="16" y="64" width="520" height="48" rx="4" fill="#f8fafc" stroke="#e2e8f0"/>
+  <rect x="16" y="124" width="360" height="8" rx="2" fill="#e2e8f0"/>
+  <rect x="16" y="142" width="300" height="8" rx="2" fill="#e2e8f0"/>
+  <rect x="16" y="168" width="100" height="22" rx="4" fill="#00a2ff" opacity="0.85"/>
+  <text x="66" y="183" text-anchor="middle" font-family="system-ui,sans-serif" font-size="10" font-weight="600" fill="#fff">Read</text>
+</svg>

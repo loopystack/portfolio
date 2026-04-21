@@ -1,0 +1,29 @@
+CUSTOMIZING THIS PORTFOLIO
+==========================
+
+This site is configured for Daniel De Leon:
+- Email: danieldeleon9921@gmail.com (also on contact form data-contact-email)
+- LinkedIn: https://www.linkedin.com/in/daniel-de-leon-a08ab6399
+
+THEME (my-profile-r2dq.vercel.app–inspired)
+-------------------------------------------
+- Dark default: deep space background (#050a14), electric blue accent (#00a2ff),
+  subtle particle field + diagonal beam in the hero. Light mode: bright gray
+  backgrounds with the same blue accent. Typography: Outfit + Inter.
+- Bright/dark: use the sun/moon control in the header (saved in localStorage as
+  portfolio-theme). Language EN/ES: dropdown next to it (portfolio-lang).
+- Tune CSS variables on html and html[data-theme="light"] in css/style.css.
+
+IMAGES AND MOCKUPS
+------------------
+- Hero: portfolio/assets/email-mockups/hero-mockup.svg
+- Portfolio grid & featured work use: portfolio/assets/images/portfolio-work-samples.png
+  (top row uses three horizontal crops of the same image; bottom row uses focal shifts).
+  Replace with individual project PNGs/JPGs per card when you have separate exports—
+  update src paths in index.html and portfolio.html.
+- Case study galleries: swap remaining .case-gallery__item placeholders for real exports.
+
+COPY
+----
+- Case studies are sample narratives; align names and results with real clients
+  where permitted.

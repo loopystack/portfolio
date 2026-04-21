@@ -1,0 +1,760 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#050a14" />
+    <script>
+      (function () {
+        try {
+          var th = localStorage.getItem("portfolio-theme");
+          if (th === "light" || th === "dark") {
+            document.documentElement.setAttribute("data-theme", th);
+          } else if (
+            window.matchMedia("(prefers-color-scheme: light)").matches
+          ) {
+            document.documentElement.setAttribute("data-theme", "light");
+          } else {
+            document.documentElement.setAttribute("data-theme", "dark");
+          }
+          if (localStorage.getItem("portfolio-lang") === "es") {
+            document.documentElement.setAttribute("lang", "es");
+          }
+        } catch (e) {}
+      })();
+    </script>
+    <title>Case Studies — Daniel De Leon</title>
+    <meta
+      name="description"
+      content="Sample case studies for email campaigns, newsletters, presentations, segmentation, and reporting."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <div class="page-wrap">
+      <header class="site-header">
+        <div class="container nav-inner">
+          <a class="logo" href="index.html">Daniel De Leon</a>
+          <nav class="nav-primary" aria-label="Primary">
+            <ul class="nav-list">
+              <li>
+                <a href="index.html" data-i18n="nav_home">Home</a>
+              </li>
+              <li>
+                <a href="portfolio.html" data-i18n="nav_portfolio">Portfolio</a>
+              </li>
+              <li>
+                <a href="services.html" data-i18n="nav_services">Services</a>
+              </li>
+              <li><a href="about.html" data-i18n="nav_about">About</a></li>
+              <li>
+                <a href="contact.html" data-i18n="nav_contact">Contact</a>
+              </li>
+              <li class="nav-cta">
+                <a
+                  class="btn btn--primary"
+                  href="contact.html"
+                  data-i18n="nav_cta"
+                  >Contact Me</a
+                >
+              </li>
+            </ul>
+          </nav>
+          <div class="site-controls" role="toolbar" aria-label="Display">
+            <label class="visually-hidden" for="lang-select" data-i18n="label_language"
+              >Language</label
+            >
+            <select id="lang-select" class="site-controls__select">
+              <option value="en">EN</option>
+              <option value="es">ES</option>
+            </select>
+            <button
+              type="button"
+              id="theme-toggle"
+              class="site-controls__theme"
+              aria-pressed="false"
+            >
+              <span class="site-controls__theme-sun" aria-hidden="true">☀</span>
+              <span class="site-controls__theme-moon" aria-hidden="true">☽</span>
+            </button>
+          </div>
+          <button
+            class="nav-toggle"
+            type="button"
+            aria-label="Open menu"
+            aria-expanded="false"
+          >
+            <span></span>
+          </button>
+        </div>
+      </header>
+
+      <main>
+        <section class="page-hero">
+          <div class="container fade-in case-study-header">
+            <p class="section-kicker">Case studies</p>
+            <h1 data-i18n="case_h1">
+              How structured design supports real marketing goals
+            </h1>
+            <p
+              style="max-width: 58ch; font-size: 1.05rem"
+              data-i18n="case_intro"
+            >
+              These case studies outline how I approach email campaigns,
+              presentations, and marketing support—process, deliverables, and
+              outcomes described in clear, qualitative terms (add real metrics
+              and screenshots from your own projects as you finalize each piece).
+            </p>
+            <p class="case-sample-note" data-i18n="case_note">
+              Gallery mockups below illustrate layout and deliverable types. Swap
+              in your own PNG or PDF exports anytime.
+            </p>
+          </div>
+        </section>
+
+        <section class="section section--tight">
+          <div class="container">
+            <nav class="case-nav fade-in" aria-label="Case studies">
+              <a href="#product-launch">Product launch</a>
+              <a href="#newsletter">Newsletter</a>
+              <a href="#healthcare">Healthcare promo</a>
+              <a href="#cinema-deck">Cinema deck</a>
+              <a href="#segmentation">Segmentation</a>
+              <a href="#performance-report">Reporting</a>
+            </nav>
+
+            <article id="product-launch" class="case-block fade-in">
+              <header>
+                <span class="card__tag">Email campaign</span>
+                <h2 style="margin-top: 0.5rem">Product launch email campaign</h2>
+                <div class="case-meta">
+                  <span class="tool-badge">Mailchimp</span>
+                  <span class="tool-badge">Canva</span>
+                  <span class="tool-badge">Brand guidelines</span>
+                </div>
+              </header>
+              <div class="case-section">
+                <h3>Overview</h3>
+                <p>
+                  A specialty home goods brand prepared to release a small
+                  collection of seasonal products. Marketing needed a short email
+                  series that felt cohesive with social creative—without
+                  repeating the same layout three times.
+                </p>
+              </div>
+              <div class="case-section">
+                <h3>Objective</h3>
+                <p>
+                  Build anticipation, communicate product value clearly, and
+                  drive traffic to the collection page—while keeping unsubscribes
+                  low through honest frequency expectations (“3 quick notes,”
+                  stated upfront in copy).
+                </p>
+              </div>
+              <div class="case-section">
+                <h3>My role</h3>
+                <p>
+                  Email layout design, Mailchimp build support, proofing, and
+                  coordination with the brand lead on final copy and imagery.
+                </p>
+              </div>
+              <div class="case-section">
+                <h3>Tools used</h3>
+                <p>Mailchimp, Canva (image cropping and light graphics), PDF brand guidelines.</p>
+              </div>
+              <div class="case-section">
+                <h3>Target audience</h3>
+                <p>
+                  Engaged subscribers who had purchased within the last year,
+                  plus a smaller “interested but not yet purchased” segment who
+                  had clicked recent campaigns.
+                </p>
+              </div>
+              <div class="case-section">
+                <h3>Process</h3>
+                <ul>
+                  <li>Clarified one primary CTA per send and aligned hero art to match landing page order.</li>
+                  <li>Built modular sections so product highlights could be swapped without breaking spacing.</li>
+                  <li>Ran a pre-send checklist: links, coupon language, image alt text, and preview text.</li>
+                </ul>
+              </div>
+              <div class="case-section">
+                <h3>Deliverables</h3>
+                <ul>
+                  <li>Three Mailchimp campaigns with consistent header/footer and distinct body storytelling.</li>
+                  <li>Short internal notes document: audience selection rationale and send schedule.</li>
+                </ul>
+              </div>
+              <div class="case-section">
+                <h3>Results</h3>
+                <p>
+                  Stakeholders reported stronger internal confidence in the
+                  launch sequence—fewer last-minute copy swaps because the layout
+                  structure was settled early. Qualitatively, customer support saw
+                  fewer “where do I buy?” questions compared to prior launches,
+                  which the team attributed to clearer CTA placement (not a
+                  measured claim—an operational observation shared in review).
+                </p>
+              </div>
+              <div class="case-section">
+                <h3>Gallery / mockups</h3>
+                <div class="case-gallery">
+                  <div class="case-gallery__item">
+                    <img
+                      src="assets/images/portfolio-01.png"
+                      width="1200"
+                      height="750"
+                      loading="lazy"
+                      alt="Product launch email — primary send layout"
+                    />
+                  </div>
+                  <div class="case-gallery__item">
+                    <img
+                      src="assets/images/portfolio-02.png"
+                      width="1200"
+                      height="750"
+                      loading="lazy"
+                      alt="Launch series send 2 — social proof module"
+                    />
+                  </div>
+                  <div class="case-gallery__item">
+                    <img
+                      src="assets/images/portfolio-03.png"
+                      width="1200"
+                      height="750"
+                      loading="lazy"
+                      alt="Launch series send 3 — final reminder"
+                    />
+                  </div>
+                </div>
+                <p class="case-sample-note">
+                  Replace with exports from your Mailchimp preview or design files when you finalize this case.
+                </p>
+              </div>
+            </article>
+
+            <article id="newsletter" class="case-block fade-in">
+              <header>
+                <span class="card__tag">Newsletter design</span>
+                <h2 style="margin-top: 0.5rem">Monthly newsletter design</h2>
+                <div class="case-meta">
+                  <span class="tool-badge">Mailchimp</span>
+                  <span class="tool-badge">Canva</span>
+                  <span class="tool-badge">Google Sheets</span>
+                </div>
+              </header>
+              <div class="case-section">
+                <h3>Overview</h3>
+                <p>
+                  A regional arts nonprofit wanted a dependable monthly digest
+                  that volunteers could update—without rebuilding the template
+                  every time.
+                </p>
+              </div>
+              <div class="case-section">
+                <h3>Objective</h3>
+                <p>
+                  Improve scanability, reduce inconsistent fonts from pasted
+                  copy, and create a repeatable monthly workflow.
+                </p>
+              </div>
+              <div class="case-section">
+                <h3>My role</h3>
+                <p>
+                  Template structure, visual hierarchy, training notes for
+                  editors, and formatting support for the first two sends.
+                </p>
+              </div>
+              <div class="case-section">
+                <h3>Tools used</h3>
+                <p>Mailchimp template editing, Canva for header graphics, Google Sheets for the monthly content grid.</p>
+              </div>
+              <div class="case-section">
+                <h3>Target audience</h3>
+                <p>
+                  Local supporters and members: mixed ages, mostly mobile opens,
+                  with a strong preference for concise event listings.
+                </p>
+              </div>
+              <div class="case-section">
+                <h3>Process</h3>
+                <ul>
+                  <li>Defined three repeatable modules: “Featured,” “Dates,” and “Community notes.”</li>
+                  <li>Set typography styles in the template to limit manual formatting drift.</li>
+                  <li>Created a simple Sheet → copy/paste workflow to reduce errors.</li>
+                </ul>
+              </div>
+              <div class="case-section">
+                <h3>Deliverables</h3>
+                <ul>
+                  <li>Mailchimp template with locked global styles where appropriate.</li>
+                  <li>One-page editor guide: what to update, what not to touch, and how to preview.</li>
+                </ul>
+              </div>
+              <div class="case-section">
+                <h3>Results</h3>
+                <p>
+                  The team described production time as “calmer”—less back-and-forth because the structure was predictable. Illustrative only: sample dashboards may show percent lifts, but real reporting should come from your analytics environment.
+                </p>
+              </div>
+              <div class="case-section">
+                <h3>Gallery / mockups</h3>
+                <div class="case-gallery">
+                  <div class="case-gallery__item">
+                    <img
+                      src="assets/images/portfolio-02.png"
+                      width="1200"
+                      height="750"
+                      loading="lazy"
+                      alt="Monthly newsletter template — modules and hierarchy"
+                    />
+                  </div>
+                  <div class="case-gallery__item">
+                    <img
+                      src="assets/images/portfolio-03.png"
+                      width="1200"
+                      height="750"
+                      loading="lazy"
+                      alt="Compact digest layout variant"
+                    />
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <article id="healthcare" class="case-block fade-in">
+              <header>
+                <span class="card__tag">Email campaign</span>
+                <h2 style="margin-top: 0.5rem">Healthcare promotional email</h2>
+                <div class="case-meta">
+                  <span class="tool-badge">Mailchimp</span>
+                  <span class="tool-badge">Adobe Photoshop</span>
+                  <span class="tool-badge">Canva</span>
+                </div>
+              </header>
+              <div class="case-section">
+                <h3>Overview</h3>
+                <p>
+                  A clinic network promoted an annual wellness screening
+                  program. The email needed to feel approachable and trustworthy,
+                  not “salesy,” with careful attention to inclusive language.
+                </p>
+              </div>
+              <div class="case-section">
+                <h3>Objective</h3>
+                <p>
+                  Increase appointment requests without creating anxiety—clear
+                  benefits, transparent timing, and easy next steps.
+                </p>
+              </div>
+              <div class="case-section">
+                <h3>My role</h3>
+                <p>
+                  Layout design, image selection support, Mailchimp formatting,
+                  and coordination with compliance review notes.
+                </p>
+              </div>
+              <div class="case-section">
+                <h3>Tools used</h3>
+                <p>Photoshop (light photo adjustments), Canva layout references, Mailchimp send build.</p>
+              </div>
+              <div class="case-section">
+                <h3>Target audience</h3>
+                <p>
+                  Patients on the general newsletter list within service zip
+                  codes; excluded segments per the client’s privacy rules.
+                </p>
+              </div>
+              <div class="case-section">
+                <h3>Process</h3>
+                <ul>
+                  <li>Prioritized a calm color palette and large readable type on mobile.</li>
+                  <li>Structured content as: what it is, who it’s for, how to book, what to bring.</li>
+                  <li>Built extra spacing around disclaimers for readability.</li>
+                </ul>
+              </div>
+              <div class="case-section">
+                <h3>Deliverables</h3>
+                <ul>
+                  <li>One primary Mailchimp email plus a shorter follow-up reminder.</li>
+                  <li>Alt text drafts aligned to the approved messaging.</li>
+                </ul>
+              </div>
+              <div class="case-section">
+                <h3>Results</h3>
+                <p>
+                  The client team noted fewer phone inquiries asking basic
+                  scheduling questions, suggesting the email answered upfront
+                  needs—reported qualitatively in a stakeholder recap.
+                </p>
+              </div>
+              <div class="case-section">
+                <h3>Gallery / mockups</h3>
+                <div class="case-gallery">
+                  <div class="case-gallery__item">
+                    <img
+                      src="assets/images/portfolio-03.png"
+                      width="1200"
+                      height="750"
+                      loading="lazy"
+                      alt="Healthcare promotional email — calm layout"
+                    />
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <article id="cinema-deck" class="case-block fade-in">
+              <header>
+                <span class="card__tag">Canva presentation</span>
+                <h2 style="margin-top: 0.5rem">Cinema brand presentation deck</h2>
+                <div class="case-meta">
+                  <span class="tool-badge">Canva</span>
+                  <span class="tool-badge">Brand kit</span>
+                </div>
+              </header>
+              <div class="case-section">
+                <h3>Overview</h3>
+                <p>
+                  An independent cinema prepared to pitch a sponsorship package
+                  to local businesses. They needed a deck that felt cinematic,
+                  premium, and easy to present live or send as a PDF.
+                </p>
+              </div>
+              <div class="case-section">
+                <h3>Objective</h3>
+                <p>
+                  Communicate audience value, brand personality, and sponsorship
+                  tiers—without overcrowding slides.
+                </p>
+              </div>
+              <div class="case-section">
+                <h3>My role</h3>
+                <p>
+                  Presentation design, slide system creation, and final export
+                  prep for both widescreen and PDF sharing.
+                </p>
+              </div>
+              <div class="case-section">
+                <h3>Tools used</h3>
+                <p>Canva (brand kit, grids, locked elements), stock imagery curated to match tone.</p>
+              </div>
+              <div class="case-section">
+                <h3>Target audience</h3>
+                <p>
+                  Local business owners and marketing managers—often reviewing
+                  materials quickly between meetings.
+                </p>
+              </div>
+              <div class="case-section">
+                <h3>Process</h3>
+                <ul>
+                  <li>Built a master layout set: title, section break, proof points, and pricing.</li>
+                  <li>Used consistent photo masks and margins for a “film frame” feel.</li>
+                  <li>Reduced text per slide; moved detail to an appendix.</li>
+                </ul>
+              </div>
+              <div class="case-section">
+                <h3>Deliverables</h3>
+                <ul>
+                  <li>16-slide Canva deck + PDF export package.</li>
+                  <li>Short speaker notes outline for the leadership presenter.</li>
+                </ul>
+              </div>
+              <div class="case-section">
+                <h3>Results</h3>
+                <p>
+                  The leadership team described the deck as “finally matching
+                  how we talk in person,” improving confidence in sponsor
+                  conversations—qualitative feedback rather than a scored survey.
+                </p>
+              </div>
+              <div class="case-section">
+                <h3>Gallery / mockups</h3>
+                <div class="case-gallery">
+                  <div class="case-gallery__item">
+                    <img
+                      src="assets/images/portfolio-04.png"
+                      width="1200"
+                      height="750"
+                      loading="lazy"
+                      alt="Deck slide — title and brand story"
+                    />
+                  </div>
+                  <div class="case-gallery__item">
+                    <img
+                      src="assets/images/portfolio-05.png"
+                      width="1200"
+                      height="750"
+                      loading="lazy"
+                      alt="Deck slide — audience and positioning"
+                    />
+                  </div>
+                  <div class="case-gallery__item">
+                    <img
+                      src="assets/images/portfolio-06.png"
+                      width="1200"
+                      height="750"
+                      loading="lazy"
+                      alt="Deck slide — visual system"
+                    />
+                  </div>
+                  <div class="case-gallery__item">
+                    <img
+                      src="assets/images/portfolio-04.png"
+                      width="1200"
+                      height="750"
+                      loading="lazy"
+                      alt="Deck slide — next steps"
+                    />
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <article id="segmentation" class="case-block fade-in">
+              <header>
+                <span class="card__tag">Segmentation strategy</span>
+                <h2 style="margin-top: 0.5rem">Audience segmentation plan</h2>
+                <div class="case-meta">
+                  <span class="tool-badge">Mailchimp</span>
+                  <span class="tool-badge">Google Sheets</span>
+                  <span class="tool-badge">ClickUp</span>
+                </div>
+              </header>
+              <div class="case-section">
+                <h3>Overview</h3>
+                <p>
+                  A growing online retailer had a single large list and frequent
+                  “email everyone” sends. The marketing lead wanted a practical
+                  segmentation approach that could be maintained monthly.
+                </p>
+              </div>
+              <div class="case-section">
+                <h3>Objective</h3>
+                <p>
+                  Improve relevance for key groups (new subscribers, repeat
+                  buyers, lapsed interest) without creating dozens of micro-segments.
+                </p>
+              </div>
+              <div class="case-section">
+                <h3>My role</h3>
+                <p>
+                  Facilitated working sessions, documented recommendations, and
+                  translated decisions into Mailchimp-friendly tags and groups.
+                </p>
+              </div>
+              <div class="case-section">
+                <h3>Tools used</h3>
+                <p>Mailchimp audience fields, Google Sheets mapping, ClickUp for tasks and approvals.</p>
+              </div>
+              <div class="case-section">
+                <h3>Target audience</h3>
+                <p>
+                  Internal marketing stakeholders first; external audiences were
+                  the retailer’s subscriber base segmented by behavior and interest.
+                </p>
+              </div>
+              <div class="case-section">
+                <h3>Process</h3>
+                <ul>
+                  <li>Started from business goals, not tool features.</li>
+                  <li>Defined five segments with clear “who belongs here” rules.</li>
+                  <li>Planned a monthly hygiene checklist (bounces, duplicates, outdated tags).</li>
+                </ul>
+              </div>
+              <div class="case-section">
+                <h3>Deliverables</h3>
+                <ul>
+                  <li>Segmentation one-pager with definitions and example use cases.</li>
+                  <li>Implementation checklist for the team admin.</li>
+                </ul>
+              </div>
+              <div class="case-section">
+                <h3>Results</h3>
+                <p>
+                  The team shifted from ad-hoc sends to a simple calendar by
+                  segment. Any percentage improvements should be tracked in your
+                  email platform; this sample does not include verified performance numbers.
+                </p>
+              </div>
+              <div class="case-section">
+                <h3>Gallery / mockups</h3>
+                <div class="case-gallery">
+                  <div class="case-gallery__item">
+                    <img
+                      src="assets/images/portfolio-05.png"
+                      width="1200"
+                      height="750"
+                      loading="lazy"
+                      alt="Audience segmentation map — tags and lifecycle"
+                    />
+                  </div>
+                  <div class="case-gallery__item">
+                    <img
+                      src="assets/images/portfolio-02.png"
+                      width="1200"
+                      height="750"
+                      loading="lazy"
+                      alt="Segment rules sheet — spreadsheet-style overview"
+                    />
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <article id="performance-report" class="case-block fade-in">
+              <header>
+                <span class="card__tag">Campaign report</span>
+                <h2 style="margin-top: 0.5rem">Campaign performance report</h2>
+                <div class="case-meta">
+                  <span class="tool-badge">Mailchimp</span>
+                  <span class="tool-badge">Canva</span>
+                  <span class="tool-badge">Google Sheets</span>
+                </div>
+              </header>
+              <div class="case-section">
+                <h3>Overview</h3>
+                <p>
+                  After a quarterly promotional period, leadership requested a
+                  concise recap that connected email performance to decisions for
+                  the next quarter—without a 20-slide deck.
+                </p>
+              </div>
+              <div class="case-section">
+                <h3>Objective</h3>
+                <p>
+                  Summarize what worked, what to test next, and what to keep—using
+                  language accessible to non-technical readers.
+                </p>
+              </div>
+              <div class="case-section">
+                <h3>My role</h3>
+                <p>
+                  Pulled metrics into a structured narrative, designed a one-page
+                  Canva summary, and supported the marketing lead in the review meeting.
+                </p>
+              </div>
+              <div class="case-section">
+                <h3>Tools used</h3>
+                <p>Mailchimp reporting exports, Sheets for comparisons, Canva for the summary layout.</p>
+              </div>
+              <div class="case-section">
+                <h3>Target audience</h3>
+                <p>
+                  Executive stakeholders who wanted the “so what” more than the raw numbers.
+                </p>
+              </div>
+              <div class="case-section">
+                <h3>Process</h3>
+                <ul>
+                  <li>Selected a small set of core metrics aligned to the campaign’s goal.</li>
+                  <li>Framed changes as hypotheses (“may indicate…”) rather than overclaiming causality.</li>
+                  <li>Ended with three prioritized recommendations.</li>
+                </ul>
+              </div>
+              <div class="case-section">
+                <h3>Deliverables</h3>
+                <ul>
+                  <li>One-page Canva recap PDF.</li>
+                  <li>Supporting spreadsheet with charts for those who wanted detail.</li>
+                </ul>
+              </div>
+              <div class="case-section">
+                <h3>Results</h3>
+                <p>
+                  Stakeholders called the recap “easy to act on,” with clearer
+                  alignment on what to test next. Sample/demo metrics (if shown in
+                  visuals) should be labeled—not presented as verified client results.
+                </p>
+              </div>
+              <div class="case-section">
+                <h3>Gallery / mockups</h3>
+                <div class="case-gallery">
+                  <div class="case-gallery__item">
+                    <img
+                      src="assets/images/portfolio-06.png"
+                      width="1200"
+                      height="750"
+                      loading="lazy"
+                      alt="Campaign performance summary — metrics and recommendations"
+                    />
+                  </div>
+                </div>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <section class="section">
+          <div class="container fade-in">
+            <div class="cta-band">
+              <h2>Interested in similar support?</h2>
+              <p>
+                Share what you’re planning—I’ll ask a few clarifying questions
+                and suggest a sensible first step.
+              </p>
+              <a class="btn btn--primary" href="contact.html">Contact me</a>
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <footer class="site-footer">
+        <div class="container footer-grid">
+          <div class="footer-brand">
+            <a class="logo" href="index.html">Daniel De Leon</a>
+            <p
+              class="mt-0"
+              style="margin-top: 0.75rem"
+              data-i18n="footer_tagline"
+            >
+              Daniel De Leon — email marketing and presentation design support.
+              Organized, brand-conscious, and easy for teams to run with.
+            </p>
+          </div>
+          <div class="footer-links">
+            <h4 data-i18n="footer_quick">Quick links</h4>
+            <ul>
+              <li>
+                <a href="portfolio.html" data-i18n="nav_portfolio">Portfolio</a>
+              </li>
+              <li>
+                <a href="services.html" data-i18n="nav_services">Services</a>
+              </li>
+              <li><a href="about.html" data-i18n="nav_about">About</a></li>
+              <li>
+                <a href="contact.html" data-i18n="nav_contact">Contact</a>
+              </li>
+            </ul>
+          </div>
+          <div class="footer-contact">
+            <h4 data-i18n="footer_contact_h">Contact</h4>
+            <p>
+              <a href="mailto:danieldeleon9921@gmail.com">danieldeleon9921@gmail.com</a>
+            </p>
+            <p class="footer-linkedin">
+              <a
+                href="https://www.linkedin.com/in/daniel-de-leon-a08ab6399"
+                target="_blank"
+                rel="noopener noreferrer"
+                data-i18n="footer_linkedin"
+                >LinkedIn</a
+              >
+            </p>
+          </div>
+        </div>
+        <div class="container footer-bottom">
+          <p id="footer-copy"></p>
+        </div>
+      </footer>
+    </div>
+    <script src="js/script.js"></script>
+  </body>
+</html>

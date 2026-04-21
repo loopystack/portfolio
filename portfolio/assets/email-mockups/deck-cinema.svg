@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" width="1200" height="750" role="img" aria-label="Cinema brand presentation slide mockup">
+  <defs>
+    <linearGradient id="c1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1e1b4b"/>
+      <stop offset="50%" stop-color="#312e81"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="750" fill="#0f172a"/>
+  <rect x="48" y="32" width="1104" height="686" rx="16" fill="url(#c1)" stroke="#4c1d95" stroke-width="2"/>
+  <rect x="80" y="64" width="1040" height="8" fill="#fbbf24" opacity="0.85"/>
+  <text x="120" y="200" font-family="system-ui,sans-serif" font-size="42" font-weight="700" fill="#fef3c7">Cinema brand</text>
+  <text x="120" y="260" font-family="system-ui,sans-serif" font-size="22" fill="#c4b5fd">Partner deck · story · proof · tiers</text>
+  <rect x="120" y="340" width="320" height="4" fill="#fbbf24" opacity="0.7"/>
+  <circle cx="900" cy="320" r="120" fill="#1e1b4b" stroke="#a78bfa" stroke-width="2" opacity="0.6"/>
+  <text x="120" y="480" font-family="system-ui,sans-serif" font-size="14" fill="#a5b4fc">Widescreen · reusable layouts · PDF-ready</text>
+  <text x="120" y="640" font-family="system-ui,sans-serif" font-size="11" fill="#64748b">Canva-style slide system (mockup)</text>
+</svg>

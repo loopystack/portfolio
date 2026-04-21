@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" width="1200" height="750" role="img" aria-label="Launch series email 2: social proof">
+  <rect width="1200" height="750" fill="#e8edf3"/>
+  <rect x="80" y="40" width="1040" height="670" rx="12" fill="#fff" stroke="#cbd5e1"/>
+  <rect x="120" y="90" width="960" height="48" fill="#f1f5f9"/>
+  <text x="140" y="122" font-family="system-ui,sans-serif" font-size="14" font-weight="600" fill="#0f172a">Send 2 of 3 · Social proof</text>
+  <rect x="120" y="160" width="440" height="280" rx="8" fill="#fef3c7" stroke="#fcd34d"/>
+  <text x="140" y="200" font-family="system-ui,sans-serif" font-size="16" font-weight="700" fill="#92400e">What customers say</text>
+  <rect x="140" y="220" width="380" height="10" rx="2" fill="#fde68a"/>
+  <rect x="140" y="240" width="340" height="10" rx="2" fill="#fde68a" opacity="0.7"/>
+  <rect x="580" y="160" width="500" height="280" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <text x="600" y="200" font-family="system-ui,sans-serif" font-size="14" font-weight="600" fill="#334155">Product focus</text>
+  <rect x="600" y="220" width="460" height="120" rx="6" fill="#e0f2fe"/>
+  <rect x="600" y="360" width="200" height="44" rx="6" fill="#00a2ff"/>
+  <text x="700" y="387" text-anchor="middle" font-family="system-ui,sans-serif" font-size="13" font-weight="600" fill="#fff">View details</text>
+  <text x="120" y="500" font-family="system-ui,sans-serif" font-size="11" fill="#64748b">Footer · preferences · brand</text>
+</svg>
